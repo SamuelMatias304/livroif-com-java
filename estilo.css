@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f0ff;
+    color: #333;
+}
+
+header {
+    background: #141414;
+    color: white;
+    padding: 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d7b3ff;
+}
+
+.banner {
+    width: 100%;
+    height: 300px;
+    background: url('https://preview.redd.it/chrollo-lucifer-colored-by-me-v0-a0gbhi7wka0e1.png?width=640&crop=smart&auto=webp&s=3c01b3c1915e9f0e82817ec6d6ceb8428dccde56') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2.5rem;
+    font-weight: bold;
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.destaques {
+    padding: 40px;
+}
+
+.livros-destaque {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.livro {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 300px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.livro:hover {
+    transform: scale(1.05);
+}
+
+.livro img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.grade-livros {
+    padding: 40px;
+}
+
+.lista-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}

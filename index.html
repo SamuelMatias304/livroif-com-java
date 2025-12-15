@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Livraria Mangá</title>
+    <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+<header>
+    <h1>Livraria Mangá</h1>
+    <nav>
+        <ul>
+            <li><a href="#destaques">Destaques</a></li>
+            <li><a href="#catalogo">Catálogo</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="banner">Bem-vindo à Livraria Mangá</div>
+
+<input 
+    type="text" 
+    id="busca"
+    placeholder="Buscar mangá..."
+    style="
+        width: 100%;
+        padding: 12px;
+        font-size: 1rem;
+        margin: 20px 0;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    "
+>
+
+<section id="destaques" class="destaques">
+    <h2>Livros em Destaque</h2>
+    <div class="livros-destaque">
+        <div class="livro">
+            <img src="img/-S897-FWEBP.webp" />
+            <h3>Jojo Bizarre Adventure Part 7 vol.1</h3>
+            <p>Escritor: Hirohiko Araki</p>
+        </div>
+        <div class="livro">
+            <img src="https://m.media-amazon.com/images/I/813zeSdWrtL.jpg" />
+            <h3>Bleach Vol.61</h3>
+            <p>Escritor: Tite Kubo</p>
+        </div>
+        <div class="livro">
+            <img src="img/81TmHlRleJL.jpg" />
+            <h3>Jujutsu Kaizen Vol.1</h3>
+            <p>Escritor: Gege Akutami</p>
+        </div>
+    </div>
+</section>
+
+<section id="catalogo" class="grade-livros">
+    <h2>Mais Livros</h2>
+    <div class="lista-grid">
+        <div class="livro"><img src="img/113739_520x520.jpg" /><p>Naruto Vol.43</p></div>
+        <div class="livro"><img src="img/criolo.jpg" /><p>Hunter X Hunter Vol.11</p></div>
+        <div class="livro"><img src="img/goat.webp" /><p>DragonBall Vol.33</p></div>
+        <div class="livro"><img src="img/71bB66VdTpL._AC_UF1000,1000_QL80_.jpg" /><p>One Piece Vol.103</p></div>
+        <div class="livro"><img src="img/vinland.webp" /><p>Vinland Saga Vol.2</p></div>
+        <div class="livro"><img src="img/drip.jpg" /><p>Vagabond Vol.25</p></div>
+        <div class="livro"><img src="img/motocerra.png" /><p>Chainsaw Man Vol.12</p></div>
+        <div class="livro"><img src="img/EU genio lindo.jpg" /><p>Dr. Stone Vol.23</p></div>
+    </div>
+</section>
+
+<footer id="contato">© 2025 Livraria Mangá — Todos os direitos reservados</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const busca = document.getElementById("busca");
+    const livros = document.querySelectorAll(".livro");
+
+    busca.addEventListener("keyup", function () {
+        const texto = busca.value.toLowerCase();
+
+        livros.forEach(livro => {
+            const conteudo = livro.innerText.toLowerCase();
+            livro.style.display = conteudo.includes(texto) ? "block" : "none";
+        });
+    });
+
+});
+</script>
+
+</body>
+</html>
